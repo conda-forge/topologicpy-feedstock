@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: topologicpy
-  version: "0.9.93"
+  version: "0.9.95"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/wassimj/topologicpy/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5356ba35f1131a4428ddf5b0732b30ab06885eeb16f17814c6d7c1e8fd59699a
+  sha256: 2e597a5f71d42b1f51e7afa97f9a76296336255e3bb0f6d8eb157f3f20c6003d
 
 build:
   number: 0
